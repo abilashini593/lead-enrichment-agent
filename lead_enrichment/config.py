@@ -1,11 +1,5 @@
 # lead_enrichment/config.py
-"""Configuration loader for environment variables.
-Expected variables (set in a .env file or system env):
-- OPENAI_API_KEY (required for OpenAI provider)
-- ANTHROPIC_API_KEY (optional if you choose Anthropic)
-- LLM_PROVIDER (optional, defaults to "openai")
-- SERPAPI_KEY (optional, used for optional LinkedIn search)
-"""
+
 
 import os
 from pathlib import Path

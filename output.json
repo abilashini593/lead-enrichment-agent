@@ -1,7 +1,7 @@
 [
   {
-    "company_overview": "Postman is an API platform for building and using APIs. It simplifies each step of the API lifecycle and streamlines collaboration to create better APIs faster.",
-    "icp": "Engineers, development teams, and enterprises of all sizes (from individuals to Fortune 500 companies) involved in building, testing, managing, and distributing APIs.",
+    "company_overview": "Postman is an AI-native API platform that enables engineers and enterprises to develop, test, manage, and distribute APIs and services. It simplifies each step of the API lifecycle and streamlines collaboration to help create better APIs faster.",
+    "icp": "Engineers, development teams, and organizations of all sizes, from individuals to enterprises, who are involved in building, testing, managing, and distributing APIs.",
     "contact_points": [
       "info@postman.com",
       "info-jp@postman.com"
@@ -23,20 +23,20 @@
         "linkedin": null
       }
     ],
-    "confidence_score": 0.9
+    "confidence_score": 0.95
   },
   {
-    "company_overview": "Supabase is an open-source backend-as-a-service platform that provides developers with a suite of tools including a Postgres database, authentication, edge functions, storage, and real-time capabilities. It allows users to build and scale applications rapidly by integrating these best-of-breed products into a unified platform.",
-    "icp": "Supabase targets developers, startups, and fast-growing companies looking for a scalable, open-source backend solution to build and manage their applications, particularly those using frameworks like React, Next.js, Flutter, and Expo React Native.",
-    "contact_points": [],
-    "leadership": [],
-    "confidence_score": 0.85
-  },
-  {
-    "company_overview": "Vapi provides a platform for builders to create, deploy, and improve voice agents rapidly. It offers a unified platform with orchestration, real-time monitoring, and enterprise-grade configurability for scalable voice AI solutions.",
-    "icp": "Developers, builders, and enterprises looking to integrate voice AI agents for various use cases like customer support, lead qualification, and appointment scheduling, with a focus on scalability and compliance.",
+    "company_overview": "Supabase is an open-source platform that provides developers with a suite of backend services, including a full Postgres database, authentication, edge functions, storage, and real-time capabilities. It aims to be a Firebase alternative, enabling fast-growing companies and startups to build and scale applications efficiently.",
+    "icp": "Developers, startups, and fast-growing companies who need a scalable, open-source backend platform for building applications, offering services like database, authentication, and storage.",
     "contact_points": [],
     "leadership": [],
     "confidence_score": 0.8
+  },
+  {
+    "company_overview": "Vapi.ai provides a unified platform for builders to create, deploy, and improve voice agents rapidly. It handles the infrastructure, allowing users to configure everything from voice and conversation flow to telephony and integrations.",
+    "icp": "Developers, builders, scaling teams, and sophisticated organizations, including enterprises and Fortune 100 companies, looking to deploy and manage voice AI agents at scale.",
+    "contact_points": [],
+    "leadership": [],
+    "confidence_score": 0.9
   }
 ]

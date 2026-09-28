@@ -1,6 +1,4 @@
 """Web crawling utilities.
-Note: For full compliance with the assignment (Step 1), consider adding Playwright 
-or Selenium fallback for JavaScript-rendered SPAs like vapi.ai.
 """
 
 import logging
