@@ -1,6 +1,6 @@
-# SoftwareBrio: Autonomous Lead Enrichment Agent
+#  Autonomous Lead Enrichment Agent
 
-SoftwareBrio is a Python-based autonomous lead enrichment pipeline designed to extract, clean, and validate B2B company intelligence from web domains. By combining headless browser automation with structured LLM parsing, it transforms raw web content into standardized, schema-compliant JSON outputs.
+Developed a Python-based web scraping project to extract and collect B2B company information from websites. Implemented automated web data extraction, content parsing, data cleaning, and validation to convert unstructured website content into structured, organized JSON outputs.
 
 ## Architecture & Data Flow
 
